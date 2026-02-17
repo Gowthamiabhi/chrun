@@ -1,0 +1,20 @@
+# Python compiled files
+_pycache_/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Logs
+*.log
+logs/
+
+# Jupyter notebooks
+*.ipynb
+
+# VSCode settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
